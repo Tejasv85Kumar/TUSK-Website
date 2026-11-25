@@ -92,16 +92,11 @@ Due to privacy constraints, the system uses a **synthetic dataset** that simulat
 
 ### Chatbot
 
-* Rasa / Dialogflow
+* Local Trained
 
 ### Database
 
-* MongoDB / MySQL
-
-### Deployment (Optional)
-
-* AWS / GCP / Azure
-* Docker
+* MySQL
 
 ---
 
