@@ -1,4 +1,4 @@
-#  TUSK: Banking Fraud Detection and Customer Assistance Platform
+#  TUSK: Banking Fraud Detection and Banking Assistant
 ## Website Link
 
 https://tusk-jade.vercel.app/
