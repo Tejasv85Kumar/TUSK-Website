@@ -1,5 +1,4 @@
-#  TUSK: AI-Powered Fraud Detection and Banking Assistant
-
+#  TUSK: Banking Fraud Detection and Customer Assistance Platform
 ## Website Link
 
 https://tusk-jade.vercel.app/
